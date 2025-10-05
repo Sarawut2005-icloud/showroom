@@ -11,7 +11,7 @@ export interface Bike {
   zeroToHundred: number;
   price: number;
   image: string;
-  imageLite: string;   // ✅ เพิ่ม field
+  imageLite: string;   
   model3d: string;
   category: string;
   description: string;
